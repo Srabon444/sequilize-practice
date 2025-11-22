@@ -1,0 +1,4883 @@
+{
+  "info": {
+    "_postman_id": "29f354ad-dbed-43a0-8c5e-19810a81e48a",
+    "name": "Sequelize Practice",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48432212",
+    "_collection_link": "https://devashraful.postman.co/workspace/43fc06c4-3771-4d3b-89a7-43d5ad022126/collection/48432212-29f354ad-dbed-43a0-8c5e-19810a81e48a?action=share&source=collection_link&creator=48432212"
+  },
+  "item": [
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "Get All Users",
+          "id": "06b592f1-1884-48e9-a8ec-c5fd1066b664",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users"
+              ],
+              "query": [
+                {
+                  "key": "includePosts",
+                  "value": "true",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "75fe306a-7d76-4a7d-9956-89dcac9cad9e",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/users",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users"
+                  ],
+                  "query": [
+                    {
+                      "key": "includePosts",
+                      "value": "true",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "878"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"36e-FyVBc0eI4C/imJgUT1Yn0127zFU\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:14:43 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"users\": [\n        {\n            \"id\": 6,\n            \"firstName\": \"Sherlock\",\n            \"lastName\": \"Holmes\",\n            \"email\": \"sherlock@email.com\",\n            \"age\": 45,\n            \"isActive\": true,\n            \"bio\": \"A Detective\",\n            \"profilePicture\": null\n        },\n        {\n            \"id\": 5,\n            \"firstName\": \"John\",\n            \"lastName\": \"Cena\",\n            \"email\": \"cena@email.com\",\n            \"age\": 12,\n            \"isActive\": true,\n            \"bio\": \"A Wrestler\",\n            \"profilePicture\": null\n        },\n        {\n            \"id\": 2,\n            \"firstName\": \"Jane\",\n            \"lastName\": \"Smith\",\n            \"email\": \"jane.smith@example.com\",\n            \"age\": 28,\n            \"isActive\": true,\n            \"bio\": \"Designer and frontend enthusiast.\",\n            \"profilePicture\": null\n        },\n        {\n            \"id\": 3,\n            \"firstName\": \"Bob\",\n            \"lastName\": \"Wilson\",\n            \"email\": \"bob.wilson@example.com\",\n            \"age\": 35,\n            \"isActive\": true,\n            \"bio\": \"Full-stack developer and tech blogger.\",\n            \"profilePicture\": null\n        },\n        {\n            \"id\": 1,\n            \"firstName\": \"John\",\n            \"lastName\": \"Doe\",\n            \"email\": \"john.doe@example.com\",\n            \"age\": 30,\n            \"isActive\": false,\n            \"bio\": \"A passionate developer who loves coding and coffee.\",\n            \"profilePicture\": null\n        }\n    ],\n    \"pagination\": {\n        \"page\": 1,\n        \"limit\": 10,\n        \"total\": 5,\n        \"pages\": 1\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Create User",
+          "id": "3249c876-9952-40f6-b353-d4aab808a480",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"firstName\": \"Sherlock\",\r\n    \"lastName\": \"Holmes\",\r\n    \"email\": \"sherlock@email.com\",\r\n    \"age\": 45,\r\n    \"bio\": \"A Detective\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "420420c8-c652-4fd5-8ccc-4c4f4d0c3bcb",
+              "name": "Success",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"firstName\": \"Sherlock\",\r\n    \"lastName\": \"Holmes\",\r\n    \"email\": \"sherlock@email.com\",\r\n    \"age\": 45,\r\n    \"bio\": \"A Detective\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/users",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "272"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"110-pcx7pIz6quUlkTVOHjU/q6BPbWg\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:14:17 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"User created successfully\",\n    \"user\": {\n        \"isActive\": true,\n        \"id\": 6,\n        \"firstName\": \"Sherlock\",\n        \"lastName\": \"Holmes\",\n        \"email\": \"sherlock@email.com\",\n        \"age\": 45,\n        \"bio\": \"A Detective\",\n        \"profilePicture\": null,\n        \"updatedAt\": \"2025-11-22T08:14:17.959Z\",\n        \"createdAt\": \"2025-11-22T08:14:17.959Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update User",
+          "id": "e4f6a4e1-7f98-47e2-9956-d1cd687fdf95",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"firstName\": \"John\",\r\n    \"lastName\": \"Cena\",\r\n    \"email\": \"jcena@email.com\",\r\n    \"age\": 12,\r\n    \"bio\": \"A Wrestler\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "a5734bc0-c7d6-469f-9ec9-2c5e57c619cf",
+              "name": "Success",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"firstName\": \"John\",\r\n    \"lastName\": \"Cena\",\r\n    \"email\": \"jcena@email.com\",\r\n    \"age\": 12,\r\n    \"bio\": \"A Wrestler\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/users/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "5"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "223"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"df-V9MoUoj8o4mJVaSY2g30AfhfwMI\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:36:54 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"User updated successfully\",\n    \"user\": {\n        \"id\": 5,\n        \"firstName\": \"John\",\n        \"lastName\": \"Cena\",\n        \"email\": \"jcena@email.com\",\n        \"age\": 12,\n        \"isActive\": true,\n        \"bio\": \"A Wrestler\",\n        \"profilePicture\": null,\n        \"updatedAt\": \"2025-11-22T08:36:54.516Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Create Post for User",
+          "id": "6eb6e975-bed3-4820-83ad-e31de1fe5ffd",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\": \"John Cena Post 3\",\r\n    \"content\": \"Cenas up!!!!\",\r\n    \"slug\": \"john-cena-post3-1763782980225\",\r\n    \"status\": \"published\",\r\n    \"tags\": [\"smash\", \"dance\"],\r\n    \"userId\": 5\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/:id/posts",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                ":id",
+                "posts"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "c481e9f4-9ed5-44a1-b559-683796e4c3f3",
+              "name": "Success Create Post for User",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"title\": \"John Cena Post 3\",\r\n    \"content\": \"Cenas up!!!!\",\r\n    \"slug\": \"john-cena-post3-1763782980225\",\r\n    \"status\": \"published\",\r\n    \"tags\": [\"smash\", \"dance\"],\r\n    \"userId\": 5\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/users/:id/posts",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    ":id",
+                    "posts"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "5"
+                    }
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "336"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"150-4dc4ZIkLzeFKNJvEAFlhchsoO+g\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:00:52 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Post created successfully\",\n    \"post\": {\n        \"viewCount\": 0,\n        \"id\": 9,\n        \"title\": \"John Cena Post 3\",\n        \"content\": \"Cenas up!!!!\",\n        \"slug\": \"john-cena-post3-1763782980225\",\n        \"status\": \"published\",\n        \"tags\": [\n            \"smash\",\n            \"dance\"\n        ],\n        \"userId\": 5,\n        \"updatedAt\": \"2025-11-22T08:00:52.165Z\",\n        \"createdAt\": \"2025-11-22T08:00:52.165Z\",\n        \"publishedAt\": \"2025-11-22T08:00:52.165Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get User by ID",
+          "id": "43ffa6ab-eaeb-4fc3-8f59-9dcea3f0b244",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/users/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "6"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "c7b1dfc6-f6cb-48d2-ae7a-3c17a2086272",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/users/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "6"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "156"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"9c-m35+MxL4cmggVOfWWmqhlXxTxt8\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:16:27 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"user\": {\n        \"id\": 6,\n        \"firstName\": \"Sherlock\",\n        \"lastName\": \"Holmes\",\n        \"email\": \"sherlock@email.com\",\n        \"age\": 45,\n        \"isActive\": true,\n        \"bio\": \"A Detective\",\n        \"profilePicture\": null\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Users Post",
+          "id": "4ca4ea2e-bef0-4d87-b19f-6bb53d974b87",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/users/:id/posts?status=published",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                ":id",
+                "posts"
+              ],
+              "query": [
+                {
+                  "key": "status",
+                  "value": "published"
+                }
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "aa959ebd-964a-47c5-8c5a-40f01506b2be",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/users/:id/posts?status=published",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    ":id",
+                    "posts"
+                  ],
+                  "query": [
+                    {
+                      "key": "status",
+                      "value": "published"
+                    }
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "5"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "1070"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"42e-yQGxKj4cNZRJCGX+vl+NrvzB+zk\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:37:20 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"posts\": [\n        {\n            \"id\": 9,\n            \"title\": \"John Cena Post 3\",\n            \"content\": \"Cenas up!!!!\",\n            \"slug\": \"john-cena-post3-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T08:00:52.165Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"smash\",\n                \"dance\"\n            ],\n            \"userId\": 5,\n            \"createdAt\": \"2025-11-22T08:00:52.165Z\",\n            \"updatedAt\": \"2025-11-22T08:00:52.165Z\",\n            \"author\": {\n                \"id\": 5,\n                \"firstName\": \"John\",\n                \"lastName\": \"Cena\"\n            },\n            \"comments\": []\n        },\n        {\n            \"id\": 7,\n            \"title\": \"John Cena Post 2\",\n            \"content\": \"Cenas up!!!!\",\n            \"slug\": \"john-cena-post2-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T05:24:17.830Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"smash\",\n                \"dance\"\n            ],\n            \"userId\": 5,\n            \"createdAt\": \"2025-11-22T05:24:17.830Z\",\n            \"updatedAt\": \"2025-11-22T05:24:17.830Z\",\n            \"author\": {\n                \"id\": 5,\n                \"firstName\": \"John\",\n                \"lastName\": \"Cena\"\n            },\n            \"comments\": []\n        },\n        {\n            \"id\": 5,\n            \"title\": \"John Cena Post\",\n            \"content\": \"Cenas up!!!!\",\n            \"slug\": \"john-cena-post-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T05:23:00.666Z\",\n            \"viewCount\": 0,\n            \"tags\": [],\n            \"userId\": 5,\n            \"createdAt\": \"2025-11-22T05:23:00.665Z\",\n            \"updatedAt\": \"2025-11-22T05:23:00.665Z\",\n            \"author\": {\n                \"id\": 5,\n                \"firstName\": \"John\",\n                \"lastName\": \"Cena\"\n            },\n            \"comments\": []\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete User",
+          "id": "1c58b680-42a0-4eb9-afb9-afb6c71dc71f",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/users/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "4"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "148036ad-9c92-4b56-84f6-64882309ccea",
+              "name": "Failed",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/users/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "4"
+                    }
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "63"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"3f-EzdwRpycrAfAJVkjQUx0pnd3Jj4\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:37:32 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"error\": \"User not found\",\n    \"message\": \"User with ID 4 not found\"\n}"
+            }
+          ]
+        }
+      ],
+      "id": "26485f7f-6241-4bb4-9d7c-7cf6b4cc7e2c"
+    },
+    {
+      "name": "Posts",
+      "item": [
+        {
+          "name": "Get Post by ID",
+          "id": "8fddc6e7-5089-4897-8a6c-a5e862a3ca18",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/posts/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "4"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "9ebad342-34d6-429d-9f06-7d8498852f43",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/posts/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "4"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "375"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"177-dAs92N8gSM0InQjVnUc1n4lYQuQ\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:41:41 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"post\": {\n        \"id\": 4,\n        \"title\": \"API Testing Post\",\n        \"content\": \"This post was created via API testing to demonstrate Sequelize with Express.\",\n        \"slug\": \"api-testing-post-1763782980225\",\n        \"status\": \"published\",\n        \"publishedAt\": \"2025-11-22T03:43:00.409Z\",\n        \"viewCount\": 1,\n        \"tags\": [\n            \"api\",\n            \"testing\",\n            \"sequelize\"\n        ],\n        \"userId\": 1,\n        \"createdAt\": \"2025-11-22T03:43:00.398Z\",\n        \"updatedAt\": \"2025-11-22T03:43:00.415Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Post by Slug",
+          "id": "ee0e7a21-ea0d-4235-95db-17680912501c",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/posts/slug/:slug",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts",
+                "slug",
+                ":slug"
+              ],
+              "variable": [
+                {
+                  "key": "slug",
+                  "value": "api-testing-post-1763782980225"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "eb25309b-8168-4349-b8c2-794ffaf20791",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/posts/slug/:slug",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts",
+                    "slug",
+                    ":slug"
+                  ],
+                  "variable": [
+                    {
+                      "key": "slug",
+                      "value": "api-testing-post-1763782980225"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "375"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"177-Z26THwg0hY7FZ93O/9vp4XQPfbg\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:57:24 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"post\": {\n        \"id\": 4,\n        \"title\": \"API Testing Post\",\n        \"content\": \"This post was created via API testing to demonstrate Sequelize with Express.\",\n        \"slug\": \"api-testing-post-1763782980225\",\n        \"status\": \"published\",\n        \"publishedAt\": \"2025-11-22T03:43:00.409Z\",\n        \"viewCount\": 3,\n        \"tags\": [\n            \"api\",\n            \"testing\",\n            \"sequelize\"\n        ],\n        \"userId\": 1,\n        \"createdAt\": \"2025-11-22T03:43:00.398Z\",\n        \"updatedAt\": \"2025-11-22T08:57:24.790Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get all Posts",
+          "id": "8104352b-df27-4fb0-8775-1a25fb13a876",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/posts",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "1acb081e-8603-481b-b3e9-a7bef58c3ee1",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/posts",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "2424"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"978-4tz97jXwMihv4SEoIF0DEmBKMDY\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:41:29 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"posts\": [\n        {\n            \"id\": 9,\n            \"title\": \"John Cena Post 3\",\n            \"content\": \"Cenas up!!!!\",\n            \"slug\": \"john-cena-post3-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T08:00:52.165Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"smash\",\n                \"dance\"\n            ],\n            \"userId\": 5,\n            \"createdAt\": \"2025-11-22T08:00:52.165Z\",\n            \"updatedAt\": \"2025-11-22T08:00:52.165Z\"\n        },\n        {\n            \"id\": 7,\n            \"title\": \"John Cena Post 2\",\n            \"content\": \"Cenas up!!!!\",\n            \"slug\": \"john-cena-post2-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T05:24:17.830Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"smash\",\n                \"dance\"\n            ],\n            \"userId\": 5,\n            \"createdAt\": \"2025-11-22T05:24:17.830Z\",\n            \"updatedAt\": \"2025-11-22T05:24:17.830Z\"\n        },\n        {\n            \"id\": 5,\n            \"title\": \"John Cena Post\",\n            \"content\": \"Cenas up!!!!\",\n            \"slug\": \"john-cena-post-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T05:23:00.666Z\",\n            \"viewCount\": 0,\n            \"tags\": [],\n            \"userId\": 5,\n            \"createdAt\": \"2025-11-22T05:23:00.665Z\",\n            \"updatedAt\": \"2025-11-22T05:23:00.665Z\"\n        },\n        {\n            \"id\": 4,\n            \"title\": \"API Testing Post\",\n            \"content\": \"This post was created via API testing to demonstrate Sequelize with Express.\",\n            \"slug\": \"api-testing-post-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T03:43:00.409Z\",\n            \"viewCount\": 1,\n            \"tags\": [\n                \"api\",\n                \"testing\",\n                \"sequelize\"\n            ],\n            \"userId\": 1,\n            \"createdAt\": \"2025-11-22T03:43:00.398Z\",\n            \"updatedAt\": \"2025-11-22T03:43:00.415Z\"\n        },\n        {\n            \"id\": 1,\n            \"title\": \"Getting Started with Node.js\",\n            \"content\": \"Node.js is a powerful JavaScript runtime that allows you to build server-side applications...\",\n            \"slug\": \"getting-started-with-nodejs\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T03:41:12.594Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"nodejs\",\n                \"javascript\",\n                \"backend\"\n            ],\n            \"userId\": 1,\n            \"createdAt\": \"2025-11-22T03:41:12.594Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.594Z\"\n        },\n        {\n            \"id\": 3,\n            \"title\": \"Database Design Best Practices\",\n            \"content\": \"When designing databases, there are several principles and best practices to follow...\",\n            \"slug\": \"database-design-best-practices\",\n            \"status\": \"draft\",\n            \"publishedAt\": null,\n            \"viewCount\": 0,\n            \"tags\": [\n                \"database\",\n                \"design\",\n                \"sql\"\n            ],\n            \"userId\": 3,\n            \"createdAt\": \"2025-11-22T03:41:12.594Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.594Z\"\n        },\n        {\n            \"id\": 2,\n            \"title\": \"Modern CSS Techniques\",\n            \"content\": \"CSS has evolved significantly over the years. In this post, we'll explore modern techniques...\",\n            \"slug\": \"modern-css-techniques\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T03:41:12.594Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"css\",\n                \"frontend\",\n                \"design\"\n            ],\n            \"userId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.594Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.594Z\"\n        }\n    ],\n    \"pagination\": {\n        \"page\": 1,\n        \"limit\": 10,\n        \"total\": 7,\n        \"pages\": 1\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get all Published Posts",
+          "id": "5a15cd2f-2186-4d7a-948d-a75e51fd8346",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/posts/published",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts",
+                "published"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "f22d1ae8-e3ae-4856-816f-e9a9d3691a71",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/posts/published",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts",
+                    "published"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "2335"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"91f-SbsietJLkqRUWVtZfbDGC36Nfzw\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:53:20 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"posts\": [\n        {\n            \"id\": 9,\n            \"title\": \"John Cena Post 3\",\n            \"content\": \"Cenas up!!!!\",\n            \"slug\": \"john-cena-post3-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T08:00:52.165Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"smash\",\n                \"dance\"\n            ],\n            \"userId\": 5,\n            \"createdAt\": \"2025-11-22T08:00:52.165Z\",\n            \"updatedAt\": \"2025-11-22T08:00:52.165Z\",\n            \"author\": {\n                \"id\": 5,\n                \"firstName\": \"John\",\n                \"lastName\": \"Cena\"\n            }\n        },\n        {\n            \"id\": 7,\n            \"title\": \"John Cena Post 2\",\n            \"content\": \"Cenas up!!!!\",\n            \"slug\": \"john-cena-post2-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T05:24:17.830Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"smash\",\n                \"dance\"\n            ],\n            \"userId\": 5,\n            \"createdAt\": \"2025-11-22T05:24:17.830Z\",\n            \"updatedAt\": \"2025-11-22T05:24:17.830Z\",\n            \"author\": {\n                \"id\": 5,\n                \"firstName\": \"John\",\n                \"lastName\": \"Cena\"\n            }\n        },\n        {\n            \"id\": 5,\n            \"title\": \"John Cena Post\",\n            \"content\": \"Cenas up!!!!\",\n            \"slug\": \"john-cena-post-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T05:23:00.666Z\",\n            \"viewCount\": 0,\n            \"tags\": [],\n            \"userId\": 5,\n            \"createdAt\": \"2025-11-22T05:23:00.665Z\",\n            \"updatedAt\": \"2025-11-22T05:23:00.665Z\",\n            \"author\": {\n                \"id\": 5,\n                \"firstName\": \"John\",\n                \"lastName\": \"Cena\"\n            }\n        },\n        {\n            \"id\": 4,\n            \"title\": \"API Testing Post\",\n            \"content\": \"This post was created via API testing to demonstrate Sequelize with Express.\",\n            \"slug\": \"api-testing-post-1763782980225\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T03:43:00.409Z\",\n            \"viewCount\": 1,\n            \"tags\": [\n                \"api\",\n                \"testing\",\n                \"sequelize\"\n            ],\n            \"userId\": 1,\n            \"createdAt\": \"2025-11-22T03:43:00.398Z\",\n            \"updatedAt\": \"2025-11-22T03:43:00.415Z\",\n            \"author\": {\n                \"id\": 1,\n                \"firstName\": \"John\",\n                \"lastName\": \"Doe\"\n            }\n        },\n        {\n            \"id\": 1,\n            \"title\": \"Getting Started with Node.js\",\n            \"content\": \"Node.js is a powerful JavaScript runtime that allows you to build server-side applications...\",\n            \"slug\": \"getting-started-with-nodejs\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T03:41:12.594Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"nodejs\",\n                \"javascript\",\n                \"backend\"\n            ],\n            \"userId\": 1,\n            \"createdAt\": \"2025-11-22T03:41:12.594Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.594Z\",\n            \"author\": {\n                \"id\": 1,\n                \"firstName\": \"John\",\n                \"lastName\": \"Doe\"\n            }\n        },\n        {\n            \"id\": 2,\n            \"title\": \"Modern CSS Techniques\",\n            \"content\": \"CSS has evolved significantly over the years. In this post, we'll explore modern techniques...\",\n            \"slug\": \"modern-css-techniques\",\n            \"status\": \"published\",\n            \"publishedAt\": \"2025-11-22T03:41:12.594Z\",\n            \"viewCount\": 0,\n            \"tags\": [\n                \"css\",\n                \"frontend\",\n                \"design\"\n            ],\n            \"userId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.594Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.594Z\",\n            \"author\": {\n                \"id\": 2,\n                \"firstName\": \"Jane\",\n                \"lastName\": \"Smith\"\n            }\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Create a Post",
+          "id": "cd441cd9-3a62-407e-8bcf-714146f9385b",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\": \"This is demo post\",\r\n    \"content\": \"This post was created as dummy test to demonstrate Sequelize.\",\r\n    \"slug\": \"demo-slug\",\r\n    \"status\": \"published\",\r\n    \"tags\": [\r\n        \"api\",\r\n        \"testing\",\r\n        \"sequelize\"\r\n    ],\r\n    \"userId\": 1\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/posts",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "e25d5f08-ead6-4369-85fe-2a5e8ca0111d",
+              "name": "Success",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"title\": \"This is demo post\",\r\n    \"content\": \"This post was created as dummy test to demonstrate Sequelize.\",\r\n    \"slug\": \"demo-slug\",\r\n    \"status\": \"published\",\r\n    \"tags\": [\r\n        \"api\",\r\n        \"testing\",\r\n        \"sequelize\"\r\n    ],\r\n    \"userId\": 1\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/posts",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "379"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"17b-s4aOT/mPy08VlRgfTdcpS69ZhQ8\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 09:00:52 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Post created successfully\",\n    \"post\": {\n        \"viewCount\": 0,\n        \"id\": 10,\n        \"title\": \"This is demo post\",\n        \"content\": \"This post was created as dummy test to demonstrate Sequelize.\",\n        \"slug\": \"demo-slug\",\n        \"status\": \"published\",\n        \"tags\": [\n            \"api\",\n            \"testing\",\n            \"sequelize\"\n        ],\n        \"userId\": 1,\n        \"updatedAt\": \"2025-11-22T09:00:52.433Z\",\n        \"createdAt\": \"2025-11-22T09:00:52.433Z\",\n        \"publishedAt\": \"2025-11-22T09:00:52.433Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update a Post",
+          "id": "7cf20361-e327-4906-b42e-cf95be04460b",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\": \"This is demo post that is updated!!!\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/posts/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "bdf8b8be-4d5d-413b-afe6-16f3e595e82e",
+              "name": "Success",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"title\": \"This is demo post that is updated!!!\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/posts/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "10"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "398"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"18e-ra3liMhNk2XIonmrn6N+HuKT5cM\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 09:03:04 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Post updated successfully\",\n    \"post\": {\n        \"id\": 10,\n        \"title\": \"This is demo post that is updated!!!\",\n        \"content\": \"This post was created as dummy test to demonstrate Sequelize.\",\n        \"slug\": \"demo-slug\",\n        \"status\": \"published\",\n        \"publishedAt\": \"2025-11-22T09:00:52.433Z\",\n        \"viewCount\": 0,\n        \"tags\": [\n            \"api\",\n            \"testing\",\n            \"sequelize\"\n        ],\n        \"userId\": 1,\n        \"createdAt\": \"2025-11-22T09:00:52.433Z\",\n        \"updatedAt\": \"2025-11-22T09:03:04.349Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Publish a Post",
+          "id": "a470041a-a001-4d4b-b200-2cf0ae7f7945",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"title\": \"This is demo post that is updated!!!\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/posts/:id/publish",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts",
+                ":id",
+                "publish"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "4"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "2344a987-cde8-4cd1-8e59-bd639a633678",
+              "name": "Success",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"title\": \"This is demo post that is updated!!!\"\r\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/posts/:id/publish",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts",
+                    ":id",
+                    "publish"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "4"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "415"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"19f-58V7tLuw9fXpJsCP14v2pin9s0o\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 09:08:46 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Post published successfully\",\n    \"post\": {\n        \"id\": 4,\n        \"title\": \"API Testing Post\",\n        \"content\": \"This post was created via API testing to demonstrate Sequelize with Express.\",\n        \"slug\": \"api-testing-post-1763782980225\",\n        \"status\": \"published\",\n        \"publishedAt\": \"2025-11-22T03:43:00.409Z\",\n        \"viewCount\": 3,\n        \"tags\": [\n            \"api\",\n            \"testing\",\n            \"sequelize\"\n        ],\n        \"userId\": 1,\n        \"createdAt\": \"2025-11-22T03:43:00.398Z\",\n        \"updatedAt\": \"2025-11-22T09:08:46.546Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete a Post",
+          "id": "2c0673c2-78f6-4127-88f9-88b75ac3b132",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/posts/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "9"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "2cf151f8-5856-4274-9940-12321f3f81a5",
+              "name": "Success",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/posts/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "9"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "39"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"27-ApdGuEKF5DvnjukxrpHUpaQnnd8\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 09:10:37 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Post deleted successfully\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Post Comments",
+          "id": "0623d690-e5b4-4151-a982-a27e58024b91",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/posts/:id/comments?isApproved=true",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts",
+                ":id",
+                "comments"
+              ],
+              "query": [
+                {
+                  "key": "isApproved",
+                  "value": "true"
+                }
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "9f31805f-6d37-4141-97ae-1dc2939eea8f",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/posts/:id/comments",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts",
+                    ":id",
+                    "comments"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "2"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "529"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"211-0KNzLmW8zCO9JcVlYlee0K7n6Ok\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 09:12:36 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"comments\": [\n        {\n            \"id\": 2,\n            \"content\": \"Thanks for sharing these techniques. The flexbox examples are particularly useful.\",\n            \"isApproved\": true,\n            \"userId\": 3,\n            \"postId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.601Z\",\n            \"author\": {\n                \"id\": 3,\n                \"firstName\": \"Bob\",\n                \"lastName\": \"Wilson\"\n            }\n        },\n        {\n            \"id\": 3,\n            \"content\": \"Looking forward to more content like this!\",\n            \"isApproved\": false,\n            \"userId\": 1,\n            \"postId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.601Z\",\n            \"author\": {\n                \"id\": 1,\n                \"firstName\": \"John\",\n                \"lastName\": \"Doe\"\n            }\n        }\n    ]\n}"
+            },
+            {
+              "id": "452a02d9-0bda-4a61-87c3-0d5d79a6f32f",
+              "name": "Approved",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/posts/:id/comments?isApproved=true",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts",
+                    ":id",
+                    "comments"
+                  ],
+                  "query": [
+                    {
+                      "key": "isApproved",
+                      "value": "true"
+                    }
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "2"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "292"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"124-RRNBAIA+PINRvdF4sb/y7XwdN9o\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 09:13:45 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"comments\": [\n        {\n            \"id\": 2,\n            \"content\": \"Thanks for sharing these techniques. The flexbox examples are particularly useful.\",\n            \"isApproved\": true,\n            \"userId\": 3,\n            \"postId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.601Z\",\n            \"author\": {\n                \"id\": 3,\n                \"firstName\": \"Bob\",\n                \"lastName\": \"Wilson\"\n            }\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Add Comment to Post",
+          "id": "9de4add3-d94c-4978-a2e9-3efe901842e4",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"content\": \"This is a demo comment\",\r\n    \"userId\": 5\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/posts/:id/comments",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "posts",
+                ":id",
+                "comments"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "3"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "c5bf1020-a22c-4a63-a0c5-0dee4ffc0690",
+              "name": "Success",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"content\": \"This is a demo comment\",\r\n    \"userId\": 5\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/posts/:id/comments",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "posts",
+                    ":id",
+                    "comments"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "3"
+                    }
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "215"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"d7-h9H7bfE3T40ybiPSrodZCVZ737Q\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 09:17:01 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Comment created successfully\",\n    \"comment\": {\n        \"isApproved\": false,\n        \"id\": 5,\n        \"content\": \"This is a demo comment\",\n        \"userId\": 5,\n        \"postId\": 3,\n        \"updatedAt\": \"2025-11-22T09:17:01.179Z\",\n        \"createdAt\": \"2025-11-22T09:17:01.179Z\"\n    }\n}"
+            }
+          ]
+        }
+      ],
+      "id": "c3435d12-4810-465d-8e2b-41d903c446a1"
+    },
+    {
+      "name": "Profile",
+      "item": [
+        {
+          "name": "Get all Profile",
+          "id": "c301485e-4a59-4d0b-9787-84da38ee4029",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/profiles",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "10746314-9662-4629-9e30-ddc862bac319",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/profiles",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "profiles"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "954"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"3ba-p7+8wXOuqP2mahK+0ZiXuqRfrhI\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:06:55 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"profiles\": [\n        {\n            \"id\": 1,\n            \"bio\": \"Experienced software engineer with expertise in Node.js and React.\",\n            \"website\": \"https://johndoe.dev\",\n            \"location\": \"New York, NY\",\n            \"birthDate\": null,\n            \"phone\": null,\n            \"socialMedia\": {\n                \"twitter\": \"https://twitter.com/johndoe\",\n                \"linkedin\": \"https://linkedin.com/in/johndoe\"\n            },\n            \"preferences\": {\n                \"theme\": \"light\",\n                \"language\": \"en\",\n                \"emailNotifications\": true\n            },\n            \"userId\": 1,\n            \"createdAt\": \"2025-11-22T03:41:12.589Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.589Z\"\n        },\n        {\n            \"id\": 2,\n            \"bio\": \"UI/UX Designer passionate about creating beautiful user experiences.\",\n            \"website\": \"https://janesmith.design\",\n            \"location\": \"San Francisco, CA\",\n            \"birthDate\": null,\n            \"phone\": null,\n            \"socialMedia\": {\n                \"behance\": \"https://behance.net/janesmith\",\n                \"dribbble\": \"https://dribbble.com/janesmith\"\n            },\n            \"preferences\": {\n                \"theme\": \"light\",\n                \"language\": \"en\",\n                \"emailNotifications\": true\n            },\n            \"userId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.589Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.589Z\"\n        }\n    ],\n    \"pagination\": {\n        \"page\": 1,\n        \"limit\": 10,\n        \"total\": 2,\n        \"pages\": 1\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Profile by ID",
+          "id": "e0648253-5c27-4c38-a72f-f1b4de952a2e",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/profiles/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "3"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "e4ab0b01-cdcf-45a2-9983-76a4d92537fa",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/profiles/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "profiles",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "1"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "447"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1bf-/sfmqHzWV6L8sJG2vpc/7Tu07to\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:08:43 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"profile\": {\n        \"id\": 1,\n        \"bio\": \"Experienced software engineer with expertise in Node.js and React.\",\n        \"website\": \"https://johndoe.dev\",\n        \"location\": \"New York, NY\",\n        \"birthDate\": null,\n        \"phone\": null,\n        \"socialMedia\": {\n            \"twitter\": \"https://twitter.com/johndoe\",\n            \"linkedin\": \"https://linkedin.com/in/johndoe\"\n        },\n        \"preferences\": {\n            \"theme\": \"light\",\n            \"language\": \"en\",\n            \"emailNotifications\": true\n        },\n        \"userId\": 1,\n        \"createdAt\": \"2025-11-22T03:41:12.589Z\",\n        \"updatedAt\": \"2025-11-22T03:41:12.589Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Profile by ID",
+          "id": "9f10ad7f-7d54-4569-9d6a-5b57ad3dbd9c",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/profiles/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "3"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "d99218d2-2b0d-489b-8197-9b30a7ed65a0",
+              "name": "Success",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/profiles/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "profiles",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "3"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "512"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"200-VcpoZuIxIZZmo22Cp877asJ34so\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:23:32 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Profile updated successfully\",\n    \"profile\": {\n        \"id\": 3,\n        \"bio\": \"Experienced London detective, helps the police and people.\",\n        \"website\": \"https://sherlock.com\",\n        \"location\": \"221B, Backer Street, London\",\n        \"birthDate\": \"1925-11-22\",\n        \"phone\": \"123456789\",\n        \"socialMedia\": {\n            \"twitter\": \"https://twitter.com/sherlock\",\n            \"linkedin\": \"https://linkedin.com/in/sherlock\"\n        },\n        \"preferences\": {\n            \"theme\": \"dark\",\n            \"language\": \"en\",\n            \"emailNotifications\": true\n        },\n        \"userId\": 6,\n        \"createdAt\": \"2025-11-22T08:15:42.582Z\",\n        \"updatedAt\": \"2025-11-22T08:22:07.138Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Profile Preferences",
+          "id": "774189f9-05c8-4eec-aab7-22e46b35520f",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"key\": \"emailNotifications\",\r\n    \"value\": false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/profiles/:id/preferences",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles",
+                ":id",
+                "preferences"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "3"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "50eea013-0b23-4235-a5c4-a7e1a02922cf",
+              "name": "Success",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"key\": \"emailNotifications\",\r\n    \"value\": false\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/profiles/:id/preferences",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "profiles",
+                    ":id",
+                    "preferences"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "3"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "516"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"204-IQBWjnSIZIVrW4l8VErTxHS9H+I\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:29:50 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Preference updated successfully\",\n    \"profile\": {\n        \"id\": 3,\n        \"bio\": \"Experienced London detective, helps the police and people.\",\n        \"website\": \"https://sherlock.com\",\n        \"location\": \"221B, Backer Street, London\",\n        \"birthDate\": \"1925-11-22\",\n        \"phone\": \"123456789\",\n        \"socialMedia\": {\n            \"twitter\": \"https://twitter.com/sherlock\",\n            \"linkedin\": \"https://linkedin.com/in/sherlock\"\n        },\n        \"preferences\": {\n            \"theme\": \"dark\",\n            \"language\": \"en\",\n            \"emailNotifications\": false\n        },\n        \"userId\": 6,\n        \"createdAt\": \"2025-11-22T08:15:42.582Z\",\n        \"updatedAt\": \"2025-11-22T08:29:50.125Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Add/Update Social Media",
+          "id": "9a8a45ca-9fcb-4fb1-835d-b89644ba3aae",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"platform\": \"instagram\",\r\n    \"url\": \"https://twitter.com/simplesherlock\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/profiles/:id/social-media",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles",
+                ":id",
+                "social-media"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "3"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "dc1d2f20-4dc9-4c0d-bdc3-6ff726852e9c",
+              "name": "Success",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"platform\": \"instagram\",\r\n    \"url\": \"https://twitter.com/simplesherlock\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/profiles/:id/social-media",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "profiles",
+                    ":id",
+                    "social-media"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "3"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "576"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"240-DDz5W+j+VUgmW2X3d4OatgxHItU\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:34:05 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Social media link added successfully\",\n    \"profile\": {\n        \"id\": 3,\n        \"bio\": \"Experienced London detective, helps the police and people.\",\n        \"website\": \"https://sherlock.com\",\n        \"location\": \"221B, Backer Street, London\",\n        \"birthDate\": \"1925-11-22\",\n        \"phone\": \"123456789\",\n        \"socialMedia\": {\n            \"twitter\": \"https://twitter.com/sherlockholmes\",\n            \"linkedin\": \"https://linkedin.com/in/sherlock\",\n            \"instagram\": \"https://twitter.com/simplesherlock\"\n        },\n        \"preferences\": {\n            \"theme\": \"dark\",\n            \"language\": \"en\",\n            \"emailNotifications\": false\n        },\n        \"userId\": 6,\n        \"createdAt\": \"2025-11-22T08:15:42.582Z\",\n        \"updatedAt\": \"2025-11-22T08:34:05.024Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Profile by UserId",
+          "id": "cf81d61c-3574-4792-883d-df7cc279794e",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/profiles/:userId",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles",
+                ":userId"
+              ],
+              "variable": [
+                {
+                  "key": "userId",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "d5befcd3-ab35-4668-8f4c-f4ff63880c69",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/profiles/:userId",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "profiles",
+                    ":userId"
+                  ],
+                  "variable": [
+                    {
+                      "key": "userId",
+                      "value": "2"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "460"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1cc-a15Is4o3ticrtN20oYL4A8QkAC0\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:10:29 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"profile\": {\n        \"id\": 2,\n        \"bio\": \"UI/UX Designer passionate about creating beautiful user experiences.\",\n        \"website\": \"https://janesmith.design\",\n        \"location\": \"San Francisco, CA\",\n        \"birthDate\": null,\n        \"phone\": null,\n        \"socialMedia\": {\n            \"behance\": \"https://behance.net/janesmith\",\n            \"dribbble\": \"https://dribbble.com/janesmith\"\n        },\n        \"preferences\": {\n            \"theme\": \"light\",\n            \"language\": \"en\",\n            \"emailNotifications\": true\n        },\n        \"userId\": 2,\n        \"createdAt\": \"2025-11-22T03:41:12.589Z\",\n        \"updatedAt\": \"2025-11-22T03:41:12.589Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Create Profile",
+          "id": "19e97d92-0c8d-4e9d-93d9-55b4676f09cc",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n            \"bio\": \"Experienced software engineer with expertise in Node.js.\",\r\n            \"website\": \"https://sherlock.com\",\r\n            \"location\": \"221B, Backer Street, London\",\r\n            \"birthDate\": \"1925-11-22T03\",\r\n            \"phone\": 123456789,\r\n            \"socialMedia\": {\r\n                \"twitter\": \"https://twitter.com/sherlock\",\r\n                \"linkedin\": \"https://linkedin.com/in/sherlock\"\r\n            },\r\n            \"preferences\": {\r\n                \"theme\": \"dark\",\r\n                \"language\": \"en\",\r\n                \"emailNotifications\": true\r\n            },\r\n            \"userId\": 6\r\n        }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/profiles",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "a9d5c737-c11d-4a25-82c2-744dce80e692",
+              "name": "Success",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n            \"bio\": \"Experienced software engineer with expertise in Node.js.\",\r\n            \"website\": \"https://sherlock.com\",\r\n            \"location\": \"221B, Backer Street, London\",\r\n            \"birthDate\": \"1925-11-22T03\",\r\n            \"phone\": 123456789,\r\n            \"socialMedia\": {\r\n                \"twitter\": \"https://twitter.com/sherlock\",\r\n                \"linkedin\": \"https://linkedin.com/in/sherlock\"\r\n            },\r\n            \"preferences\": {\r\n                \"theme\": \"dark\",\r\n                \"language\": \"en\",\r\n                \"emailNotifications\": true\r\n            },\r\n            \"userId\": 6\r\n        }",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/profiles",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "profiles"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "510"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1fe-FnCS9aVFy7XClRu2EdoXWgVciLs\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:15:42 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Profile created successfully\",\n    \"profile\": {\n        \"id\": 3,\n        \"bio\": \"Experienced software engineer with expertise in Node.js.\",\n        \"website\": \"https://sherlock.com\",\n        \"location\": \"221B, Backer Street, London\",\n        \"birthDate\": \"1925-11-22\",\n        \"phone\": \"123456789\",\n        \"socialMedia\": {\n            \"twitter\": \"https://twitter.com/sherlock\",\n            \"linkedin\": \"https://linkedin.com/in/sherlock\"\n        },\n        \"preferences\": {\n            \"theme\": \"dark\",\n            \"language\": \"en\",\n            \"emailNotifications\": true\n        },\n        \"userId\": 6,\n        \"updatedAt\": \"2025-11-22T08:15:42.582Z\",\n        \"createdAt\": \"2025-11-22T08:15:42.582Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete Profile",
+          "id": "a2845314-5264-4dc1-869b-d74e3cd7f66d",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/profiles/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "profiles",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "2"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "83cdadff-e026-4e72-a976-a3ca9f601196",
+              "name": "Success",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/profiles/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "profiles",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "2"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "42"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"2a-TkGcC/0+lkh26Mo7bHbw30135PA\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 08:36:18 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Profile deleted successfully\"\n}"
+            }
+          ]
+        }
+      ],
+      "id": "1b06b1b1-e827-47b0-a1b5-3fa007228aa9"
+    },
+    {
+      "name": "Comments",
+      "item": [
+        {
+          "name": "Get all Comments",
+          "id": "2e490fea-ceec-4383-9b31-c586497801fc",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/comments",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "comments"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "eee226a5-d75c-4d8b-a7e3-49470c918d34",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/comments",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "998"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"3e6-4IYOJV0pRcnV7hNkIAeNfMFXfio\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 12:04:31 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"comments\": [\n        {\n            \"id\": 5,\n            \"content\": \"This is a demo comment\",\n            \"isApproved\": false,\n            \"userId\": 5,\n            \"postId\": 3,\n            \"createdAt\": \"2025-11-22T09:17:01.179Z\",\n            \"updatedAt\": \"2025-11-22T09:17:01.179Z\"\n        },\n        {\n            \"id\": 4,\n            \"content\": \"This is a test comment created via API.\",\n            \"isApproved\": true,\n            \"userId\": 1,\n            \"postId\": 4,\n            \"createdAt\": \"2025-11-22T03:43:00.420Z\",\n            \"updatedAt\": \"2025-11-22T03:43:00.441Z\"\n        },\n        {\n            \"id\": 1,\n            \"content\": \"Great article! Very helpful for beginners.\",\n            \"isApproved\": true,\n            \"userId\": 2,\n            \"postId\": 1,\n            \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.601Z\"\n        },\n        {\n            \"id\": 2,\n            \"content\": \"Thanks for sharing these techniques. The flexbox examples are particularly useful.\",\n            \"isApproved\": true,\n            \"userId\": 3,\n            \"postId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.601Z\"\n        },\n        {\n            \"id\": 3,\n            \"content\": \"Looking forward to more content like this!\",\n            \"isApproved\": false,\n            \"userId\": 1,\n            \"postId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.601Z\"\n        }\n    ],\n    \"pagination\": {\n        \"page\": 1,\n        \"limit\": 10,\n        \"total\": 5,\n        \"pages\": 1\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Approved Comments",
+          "id": "975d2b8e-faf8-46c4-a341-715aa33e08aa",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/comments/approved",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "comments",
+                "approved"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "67045adb-dd79-43f1-90c4-652273dc9d94",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/comments/approved",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "comments",
+                    "approved"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "1017"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"3f9-gitLmN5aMWdWosvENC0UC10SRXw\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 12:05:15 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"comments\": [\n        {\n            \"id\": 4,\n            \"content\": \"This is a test comment created via API.\",\n            \"isApproved\": true,\n            \"userId\": 1,\n            \"postId\": 4,\n            \"createdAt\": \"2025-11-22T03:43:00.420Z\",\n            \"updatedAt\": \"2025-11-22T03:43:00.441Z\",\n            \"author\": {\n                \"id\": 1,\n                \"firstName\": \"John\",\n                \"lastName\": \"Doe\"\n            },\n            \"post\": {\n                \"id\": 4,\n                \"title\": \"API Testing Post\",\n                \"slug\": \"api-testing-post-1763782980225\"\n            }\n        },\n        {\n            \"id\": 1,\n            \"content\": \"Great article! Very helpful for beginners.\",\n            \"isApproved\": true,\n            \"userId\": 2,\n            \"postId\": 1,\n            \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.601Z\",\n            \"author\": {\n                \"id\": 2,\n                \"firstName\": \"Jane\",\n                \"lastName\": \"Smith\"\n            },\n            \"post\": {\n                \"id\": 1,\n                \"title\": \"Getting Started with Node.js\",\n                \"slug\": \"getting-started-with-nodejs\"\n            }\n        },\n        {\n            \"id\": 2,\n            \"content\": \"Thanks for sharing these techniques. The flexbox examples are particularly useful.\",\n            \"isApproved\": true,\n            \"userId\": 3,\n            \"postId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.601Z\",\n            \"author\": {\n                \"id\": 3,\n                \"firstName\": \"Bob\",\n                \"lastName\": \"Wilson\"\n            },\n            \"post\": {\n                \"id\": 2,\n                \"title\": \"Modern CSS Techniques\",\n                \"slug\": \"modern-css-techniques\"\n            }\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Pending Comments",
+          "id": "cd4132f8-0d53-4a54-adac-d91ba9af23a0",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/comments/pending",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "comments",
+                "pending"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "7118f27e-db15-48ef-8098-3c6fa26fb7ca",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/comments/pending",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "comments",
+                    "pending"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "645"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"285-1gKiyj5wybOLKqj8SsJxdyAZ4oY\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 12:05:52 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"comments\": [\n        {\n            \"id\": 5,\n            \"content\": \"This is a demo comment\",\n            \"isApproved\": false,\n            \"userId\": 5,\n            \"postId\": 3,\n            \"createdAt\": \"2025-11-22T09:17:01.179Z\",\n            \"updatedAt\": \"2025-11-22T09:17:01.179Z\",\n            \"author\": {\n                \"id\": 5,\n                \"firstName\": \"John\",\n                \"lastName\": \"Cena\"\n            },\n            \"post\": {\n                \"id\": 3,\n                \"title\": \"Database Design Best Practices\",\n                \"slug\": \"database-design-best-practices\"\n            }\n        },\n        {\n            \"id\": 3,\n            \"content\": \"Looking forward to more content like this!\",\n            \"isApproved\": false,\n            \"userId\": 1,\n            \"postId\": 2,\n            \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n            \"updatedAt\": \"2025-11-22T03:41:12.601Z\",\n            \"author\": {\n                \"id\": 1,\n                \"firstName\": \"John\",\n                \"lastName\": \"Doe\"\n            },\n            \"post\": {\n                \"id\": 2,\n                \"title\": \"Modern CSS Techniques\",\n                \"slug\": \"modern-css-techniques\"\n            }\n        }\n    ]\n}"
+            }
+          ]
+        },
+        {
+          "name": "Get Comment by ID",
+          "id": "7d3a6605-ab5f-4eaa-9a0c-44168bef6296",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/comments/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "comments",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "6"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "1f490c47-92f4-4c97-90fe-5fea45f57afe",
+              "name": "Success",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/comments/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "comments",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "1"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "193"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"c1-Pr0vkX5ta7W8PMxLELEjr6vyW9Y\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 12:09:22 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"comment\": {\n        \"id\": 1,\n        \"content\": \"Great article! Very helpful for beginners.\",\n        \"isApproved\": true,\n        \"userId\": 2,\n        \"postId\": 1,\n        \"createdAt\": \"2025-11-22T03:41:12.601Z\",\n        \"updatedAt\": \"2025-11-22T03:41:12.601Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Create New Comment",
+          "id": "c0b98811-83a0-455e-851e-f112f827ba8a",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"content\": \"This is a very nice post.\",\r\n    \"userId\": 5,\r\n    \"postId\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/comments",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "comments"
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "2de2ebe3-8f4b-4baa-a7ae-0e96873b5d57",
+              "name": "Success",
+              "originalRequest": {
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"content\": \"This is a very nice post.\",\r\n    \"userId\": 5,\r\n    \"postId\": 4\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/comments",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "comments"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "218"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"da-Wuwor3+7jntHUjY70VWEeKvEyMk\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 12:12:20 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Comment created successfully\",\n    \"comment\": {\n        \"isApproved\": false,\n        \"id\": 6,\n        \"content\": \"This is a very nice post.\",\n        \"userId\": 5,\n        \"postId\": 4,\n        \"updatedAt\": \"2025-11-22T12:12:20.595Z\",\n        \"createdAt\": \"2025-11-22T12:12:20.595Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Update Comment",
+          "id": "92f92677-3259-4479-8617-9095725bd701",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"content\": \"This is a very nice post!!\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/comments/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "comments",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "6"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "7f18f6dc-e5bc-47e4-a3f0-7e3d93ec5849",
+              "name": "Success",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"content\": \"This is a very nice post!!\"\r\n}",
+                  "options": {
+                    "raw": {
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/comments/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "comments",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "6"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "219"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"db-KGSOX4CQ+3k+O1M1w7peD2gVaHU\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 12:18:03 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Comment updated successfully\",\n    \"comment\": {\n        \"id\": 6,\n        \"content\": \"This is a very nice post!!\",\n        \"isApproved\": false,\n        \"userId\": 5,\n        \"postId\": 4,\n        \"createdAt\": \"2025-11-22T12:12:20.595Z\",\n        \"updatedAt\": \"2025-11-22T12:18:03.546Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Approve a Comment",
+          "id": "2bc5bc4d-261b-4caa-866b-003b0c563f02",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"content\": \"This is a very nice post!!\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/comments/:id/approve",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "comments",
+                ":id",
+                "approve"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "6"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "fa15cbaf-72bc-4754-b1fb-3fca6d23349f",
+              "name": "Success",
+              "originalRequest": {
+                "method": "PUT",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"content\": \"This is a very nice post!!\"\r\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/comments/:id/approve",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "comments",
+                    ":id",
+                    "approve"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "6"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "219"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"db-tBWjs7gqHsdp2JOdiNUWWDTS4DE\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 12:19:59 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Comment approved successfully\",\n    \"comment\": {\n        \"id\": 6,\n        \"content\": \"This is a very nice post!!\",\n        \"isApproved\": true,\n        \"userId\": 5,\n        \"postId\": 4,\n        \"createdAt\": \"2025-11-22T12:12:20.595Z\",\n        \"updatedAt\": \"2025-11-22T12:19:59.723Z\"\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "Delete a Comment",
+          "id": "10aac22d-5625-483d-adb7-77fc188ab8f7",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"content\": \"This is a very nice post.\",\r\n    \"userId\": 5,\r\n    \"postId\": 4\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/comments/:id",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "comments",
+                ":id"
+              ],
+              "variable": [
+                {
+                  "key": "id",
+                  "value": "5"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "id": "4767a7ec-6f5f-4b54-b967-821bed76dd3a",
+              "name": "Success",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\r\n    \"content\": \"This is a very nice post.\",\r\n    \"userId\": 5,\r\n    \"postId\": 4\r\n}"
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/comments/:id",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "comments",
+                    ":id"
+                  ],
+                  "variable": [
+                    {
+                      "key": "id",
+                      "value": "5"
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": "Content-Security-Policy",
+                  "value": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+                },
+                {
+                  "key": "Cross-Origin-Opener-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Cross-Origin-Resource-Policy",
+                  "value": "same-origin"
+                },
+                {
+                  "key": "Origin-Agent-Cluster",
+                  "value": "?1"
+                },
+                {
+                  "key": "Referrer-Policy",
+                  "value": "no-referrer"
+                },
+                {
+                  "key": "Strict-Transport-Security",
+                  "value": "max-age=31536000; includeSubDomains"
+                },
+                {
+                  "key": "X-Content-Type-Options",
+                  "value": "nosniff"
+                },
+                {
+                  "key": "X-DNS-Prefetch-Control",
+                  "value": "off"
+                },
+                {
+                  "key": "X-Download-Options",
+                  "value": "noopen"
+                },
+                {
+                  "key": "X-Frame-Options",
+                  "value": "SAMEORIGIN"
+                },
+                {
+                  "key": "X-Permitted-Cross-Domain-Policies",
+                  "value": "none"
+                },
+                {
+                  "key": "X-XSS-Protection",
+                  "value": "0"
+                },
+                {
+                  "key": "Access-Control-Allow-Origin",
+                  "value": "*"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "42"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"2a-kae3SxLlaCR7CeYz32LJVsXhrGg\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 22 Nov 2025 12:21:12 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Comment deleted successfully\"\n}"
+            }
+          ]
+        }
+      ],
+      "id": "ca396f3d-730b-41de-b8e3-2d6f907ec237"
+    },
+    {
+      "name": "Health",
+      "id": "0bec4602-790e-4b21-ad65-95fc7e85b81e",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/health",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "health"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

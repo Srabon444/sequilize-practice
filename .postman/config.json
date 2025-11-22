@@ -1,0 +1,14 @@
+{
+  "workspace": {
+    "id": "43fc06c4-3771-4d3b-89a7-43d5ad022126"
+  },
+  "entities": {
+    "collections": [
+      "..\\postman\\collections\\Sequelize Practice.postman_collection.json"
+    ],
+    "environments": [],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
